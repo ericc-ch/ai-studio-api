@@ -31,6 +31,7 @@
     "citty": "^0.1.6",
     "clipboardy": "^4.0.0",
     "consola": "^3.4.2",
+    "effect": "^3.16.12",
     "hono": "^4.8.3",
     "jsdom": "^26.1.0",
     "playwright": "^1.53.1",

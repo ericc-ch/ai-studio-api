@@ -3,6 +3,7 @@
 import { defineCommand, runMain } from "citty"
 import clipboard from "clipboardy"
 import consola from "consola"
+import { Effect } from "effect"
 import { serve, type ServerHandler } from "srvx"
 import invariant from "tiny-invariant"
 
@@ -208,4 +209,4 @@ const main = defineCommand({
   },
 })
 
-void runMain(main)
+Effect.runFork(Effect.tryPromise(() => runMain(main)))
